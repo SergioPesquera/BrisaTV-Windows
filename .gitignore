@@ -1,0 +1,14 @@
+*
+!/.gitignore
+!/.gitattributes
+!/*.cs
+!/BrisaTV.csproj
+!/brisa.ico
+!/LICENSE
+!/README.md
+!/DEPENDENCIAS.md
+!/Compilar.ps1
+!/Distribucion/
+!/Distribucion/*.cs
+!/Distribucion/*.manifest
+!/Distribucion/*.txt
